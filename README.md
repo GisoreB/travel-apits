@@ -27,7 +27,6 @@ This is a RESTful API for managing travel-related information, including cities,
 Install the dependencies:
 
 ```shell
-cd TravelAPITS
 npm install
 ```
 
