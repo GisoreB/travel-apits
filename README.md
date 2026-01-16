@@ -93,12 +93,14 @@ Make sure to set the following environment variables:
 - `DATABASE_NAME` - PostgreSQL database name
 - `JWT_SECRET` - Secret key for JSON Web Token generation
 
-## Contributing
+## Screenshots
+<img width="1920" height="1080" alt="Screenshot 2026-01-16 115310" src="https://github.com/user-attachments/assets/6de752e1-5d9c-4d9c-8ee6-3f23759ff255" />
+<img width="1917" height="999" alt="Screenshot 2026-01-16 115418" src="https://github.com/user-attachments/assets/6640e4f8-d37b-46d7-9317-6abbf021c388" />
+<img width="1916" height="1011" alt="Screenshot 2026-01-16 115441" src="https://github.com/user-attachments/assets/89771d14-020e-4ee5-a112-f2d84591e53c" />
+<img width="963" height="398" alt="Screenshot 2026-01-16 115502" src="https://github.com/user-attachments/assets/7c49535f-7221-43c6-8371-e31519638a49" />
+<img width="1919" height="1019" alt="Screenshot 2026-01-16 115509" src="https://github.com/user-attachments/assets/43e37485-7dc9-4fb3-bcf8-efde1e6c1cc4" />
+<img width="1915" height="1020" alt="Screenshot 2026-01-16 115520" src="https://github.com/user-attachments/assets/92709e36-0169-4c28-bb68-ca7608287de6" />
+<img width="1919" height="994" alt="Screenshot 2026-01-16 115553" src="https://github.com/user-attachments/assets/3e7dbf2b-36b4-4998-9f6a-a995ab24e62f" />
+<img width="1920" height="1080" alt="Screenshot 2026-01-16 115949" src="https://github.com/user-attachments/assets/9357a15d-1828-497f-9a5e-3816c96d1242" />
+<img width="1920" height="1080" alt="Screenshot 2026-01-16 120147" src="https://github.com/user-attachments/assets/688759ec-980b-4b8f-9619-b79a3e7457c0" />
 
-Contributions are welcome! Please feel free to open issues or submit pull requests.
-
-## License
-
-This project is licensed under the GPL-3.0 License.
-
-Copyright 2023, Max Base
