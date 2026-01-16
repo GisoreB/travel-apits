@@ -24,12 +24,6 @@ This is a RESTful API for managing travel-related information, including cities,
 
 ## Installation
 
-Clone the repository:
-
-```shell
-git clone https://github.com/BaseMax/TravelAPITS.git
-```
-
 Install the dependencies:
 
 ```shell
